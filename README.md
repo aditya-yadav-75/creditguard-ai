@@ -4,6 +4,9 @@
 **Case Study No. 135 – Machine Learning Fundamentals (Module V – Supervised Learning: Classification | CO3)**  
 **ITM Skills University | School of FutureTech**
 
+- **Live Public Application:** [https://creditguard-ai-135.streamlit.app/](https://creditguard-ai-135.streamlit.app/)
+- **Source Repository (Private):** [https://github.com/aditya-yadav-75/creditguard-ai](https://github.com/aditya-yadav-75/creditguard-ai)
+
 ---
 
 ## 1. Project Introduction & Problem Statement
@@ -116,12 +119,13 @@ streamlit run app.py
 
 ---
 
-## 10. Free Deployment (Streamlit Community Cloud)
-CreditGuard AI is pre-configured for zero-cost deployment on **Streamlit Community Cloud** with `app.py` as the entry point:
-- **Repository:** `<your-username>/CreditGuard-AI`
+## 10. Live Deployment (Streamlit Community Cloud)
+CreditGuard AI is deployed on **Streamlit Community Cloud** with `app.py` as the entry point:
+- **Public App URL:** [https://creditguard-ai-135.streamlit.app/](https://creditguard-ai-135.streamlit.app/)
+- **Repository:** `aditya-yadav-75/creditguard-ai` (`Private`)
 - **Branch:** `main`
 - **Main file path:** `app.py`
-- **Python version (Advanced settings):** `3.12` or `3.13`
+- **Python runtime (Cloud):** `3.12` (`Python 3.12.16`, local dev `Python 3.14.0`)
 - **Dependencies:** Installed automatically from [requirements.txt](requirements.txt) (`streamlit>=1.68.0`, `scikit-learn>=1.10.0,<1.11.0`, `pandas`, `numpy`, `matplotlib`, `seaborn`, `altair`, `joblib`, `pillow`).
 
 See [docs/DEPLOYMENT_GUIDE.md](docs/DEPLOYMENT_GUIDE.md) for GitHub setup, exact deployment steps, troubleshooting, and redeploying updates.
