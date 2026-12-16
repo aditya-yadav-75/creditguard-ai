@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 364 82" width="184" height="41" role="img" aria-label="creditguard AI logo"><g fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- c -->
+  <path d="M 32 39 A 11 11 0 1 0 32 53" />
+  <!-- r (flowing open curve) -->
+  <path d="M 43 57 L 43 44 A 10 10 0 0 1 56 36" />
+  <!-- e (continuous horizontal bar into rounded bowl) -->
+  <path d="M 62 46 L 82 46 A 10.5 10.5 0 1 0 79 54.5" />
+  <!-- d (rounded bowl + tall clean stem) -->
+  <path d="M 111 18 L 111 57 M 111 45 A 11 11 0 1 0 111 47" />
+  <!-- i (stem + geometric dot) -->
+  <path d="M 125 36 L 125 57" />
+  <circle cx="125" cy="24" r="2.8" fill="#FFFFFF" stroke="none" />
+  <!-- t (flowing curved base + crossbar) -->
+  <path d="M 141 21 L 141 51 A 6 6 0 0 0 149 56.5 M 135 36 L 149 36" />
+  <!-- g (geometric bowl + flowing descender tail) -->
+  <path d="M 178 36 L 178 58 A 11 11 0 0 1 160 67.5 M 178 45 A 11 11 0 1 0 178 47" />
+  <!-- u -->
+  <path d="M 192 36 L 192 48 A 10 10 0 0 0 212 48 L 212 36 L 212 57" />
+  <!-- a (rounded loop + terminal stem) -->
+  <path d="M 243 36 L 243 57 M 243 45 A 10.5 10.5 0 1 0 243 47" />
+  <!-- r -->
+  <path d="M 257 57 L 257 44 A 10 10 0 0 1 270 36" />
+  <!-- d -->
+  <path d="M 297 18 L 297 57 M 297 45 A 11 11 0 1 0 297 47" />
+
+  <path d="M 326 10 Q 327.5 22 339 23.5 Q 327.5 25 326 37 Q 324.5 25 313 23.5 Q 324.5 22 326 10 Z" fill="#FFFFFF" stroke="none" />
+  <path d="M 346 6 Q 346.8 11.5 352 12.2 Q 346.8 13 346 18.5 Q 345.2 13 340 12.2 Q 345.2 11.5 346 6 Z" fill="#FFFFFF" stroke="none" />
+</g></svg>

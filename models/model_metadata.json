@@ -1,0 +1,302 @@
+{
+  "project": "CreditGuard AI",
+  "tagline": "Intelligent Credit Card Fraud Detection System",
+  "dataset": {
+    "total_transactions": 10000,
+    "total_fraud": 187,
+    "overall_fraud_rate_pct": 1.87,
+    "train_transactions": 8000,
+    "train_fraud": 150,
+    "train_fraud_rate_pct": 1.88,
+    "test_transactions": 2000,
+    "test_fraud": 37,
+    "test_fraud_rate_pct": 1.85,
+    "split_strategy": "Chronological 80/20 split (zero temporal or test-set leakage)"
+  },
+  "model": {
+    "algorithm": "LogisticRegression(class_weight='balanced', max_iter=1000)",
+    "roc_auc": 0.9934,
+    "pr_auc_test": 0.8181,
+    "pr_auc_train": 0.8179,
+    "default_threshold_0_50": {
+      "threshold": 0.5,
+      "accuracy": 0.96,
+      "precision": 0.3097,
+      "recall": 0.9459,
+      "f1_score": 0.4667,
+      "confusion_matrix": {
+        "tn": 1885,
+        "fp": 78,
+        "fn": 2,
+        "tp": 35
+      },
+      "false_positive_rate": 0.0397,
+      "alert_rate": 0.0565
+    },
+    "fixed_precision_operating_point": {
+      "threshold": 0.988664,
+      "accuracy": 0.992,
+      "precision": 0.8621,
+      "recall": 0.6757,
+      "f1_score": 0.7576,
+      "confusion_matrix": {
+        "tn": 1959,
+        "fp": 4,
+        "fn": 12,
+        "tp": 25
+      },
+      "false_positive_rate": 0.002,
+      "alert_rate": 0.0145,
+      "target_precision": 0.8,
+      "target_achieved": true
+    },
+    "recall_at_fixed_precision_table": [
+      {
+        "threshold": 0.822718,
+        "accuracy": 0.9825,
+        "precision": 0.5156,
+        "recall": 0.8919,
+        "f1_score": 0.6535,
+        "confusion_matrix": {
+          "tn": 1932,
+          "fp": 31,
+          "fn": 4,
+          "tp": 33
+        },
+        "false_positive_rate": 0.0158,
+        "alert_rate": 0.032,
+        "target_precision": 0.5,
+        "target_achieved": true
+      },
+      {
+        "threshold": 0.949768,
+        "accuracy": 0.989,
+        "precision": 0.6667,
+        "recall": 0.8108,
+        "f1_score": 0.7317,
+        "confusion_matrix": {
+          "tn": 1948,
+          "fp": 15,
+          "fn": 7,
+          "tp": 30
+        },
+        "false_positive_rate": 0.0076,
+        "alert_rate": 0.0225,
+        "target_precision": 0.6,
+        "target_achieved": true
+      },
+      {
+        "threshold": 0.968059,
+        "accuracy": 0.9895,
+        "precision": 0.7,
+        "recall": 0.7568,
+        "f1_score": 0.7273,
+        "confusion_matrix": {
+          "tn": 1951,
+          "fp": 12,
+          "fn": 9,
+          "tp": 28
+        },
+        "false_positive_rate": 0.0061,
+        "alert_rate": 0.02,
+        "target_precision": 0.7,
+        "target_achieved": true
+      },
+      {
+        "threshold": 0.984313,
+        "accuracy": 0.9905,
+        "precision": 0.7647,
+        "recall": 0.7027,
+        "f1_score": 0.7324,
+        "confusion_matrix": {
+          "tn": 1955,
+          "fp": 8,
+          "fn": 11,
+          "tp": 26
+        },
+        "false_positive_rate": 0.0041,
+        "alert_rate": 0.017,
+        "target_precision": 0.75,
+        "target_achieved": true
+      },
+      {
+        "threshold": 0.988664,
+        "accuracy": 0.992,
+        "precision": 0.8621,
+        "recall": 0.6757,
+        "f1_score": 0.7576,
+        "confusion_matrix": {
+          "tn": 1959,
+          "fp": 4,
+          "fn": 12,
+          "tp": 25
+        },
+        "false_positive_rate": 0.002,
+        "alert_rate": 0.0145,
+        "target_precision": 0.8,
+        "target_achieved": true
+      },
+      {
+        "threshold": 0.988664,
+        "accuracy": 0.992,
+        "precision": 0.8621,
+        "recall": 0.6757,
+        "f1_score": 0.7576,
+        "confusion_matrix": {
+          "tn": 1959,
+          "fp": 4,
+          "fn": 12,
+          "tp": 25
+        },
+        "false_positive_rate": 0.002,
+        "alert_rate": 0.0145,
+        "target_precision": 0.85,
+        "target_achieved": true
+      },
+      {
+        "threshold": 0.99854,
+        "accuracy": 0.9895,
+        "precision": 0.9,
+        "recall": 0.4865,
+        "f1_score": 0.6316,
+        "confusion_matrix": {
+          "tn": 1961,
+          "fp": 2,
+          "fn": 19,
+          "tp": 18
+        },
+        "false_positive_rate": 0.001,
+        "alert_rate": 0.01,
+        "target_precision": 0.9,
+        "target_achieved": true
+      }
+    ],
+    "unweighted_baseline_0_50": {
+      "threshold": 0.5,
+      "accuracy": 0.989,
+      "precision": 0.7586,
+      "recall": 0.5946,
+      "f1_score": 0.6667,
+      "confusion_matrix": {
+        "tn": 1956,
+        "fp": 7,
+        "fn": 15,
+        "tp": 22
+      },
+      "false_positive_rate": 0.0036,
+      "alert_rate": 0.0145
+    },
+    "category_mean_amounts_train": {
+      "Dining & Restaurants": 60.47,
+      "Electronics": 353.95,
+      "Entertainment": 88.5,
+      "Gas & Fuel": 49.23,
+      "Grocery": 70.57,
+      "Online Services": 116.85,
+      "Retail & Apparel": 119.25,
+      "Travel & Lodging": 356.86
+    },
+    "feature_coefficients": [
+      {
+        "feature": "merchant_category_Travel & Lodging",
+        "coefficient": -3.4715
+      },
+      {
+        "feature": "log_amount",
+        "coefficient": 2.5556
+      },
+      {
+        "feature": "merchant_category_Online Services",
+        "coefficient": 2.0702
+      },
+      {
+        "feature": "merchant_category_Dining & Restaurants",
+        "coefficient": 1.684
+      },
+      {
+        "feature": "log_distance",
+        "coefficient": 1.5952
+      },
+      {
+        "feature": "log_amount_ratio",
+        "coefficient": 1.5263
+      },
+      {
+        "feature": "merchant_category_Grocery",
+        "coefficient": -1.4304
+      },
+      {
+        "feature": "merchant_category_Retail & Apparel",
+        "coefficient": -1.0908
+      },
+      {
+        "feature": "hour_of_day",
+        "coefficient": -0.7725
+      },
+      {
+        "feature": "merchant_category_Electronics",
+        "coefficient": 0.7441
+      },
+      {
+        "feature": "amount_ratio",
+        "coefficient": -0.7409
+      },
+      {
+        "feature": "hour_cos",
+        "coefficient": 0.6811
+      },
+      {
+        "feature": "hour_sin",
+        "coefficient": -0.6692
+      },
+      {
+        "feature": "merchant_category_Entertainment",
+        "coefficient": 0.6532
+      },
+      {
+        "feature": "distance_from_home",
+        "coefficient": 0.617
+      },
+      {
+        "feature": "is_night_hour",
+        "coefficient": 0.5355
+      },
+      {
+        "feature": "amount",
+        "coefficient": -0.2234
+      },
+      {
+        "feature": "night_x_log_distance",
+        "coefficient": -0.1856
+      },
+      {
+        "feature": "ratio_x_log_distance",
+        "coefficient": -0.1613
+      },
+      {
+        "feature": "merchant_category_Gas & Fuel",
+        "coefficient": -0.0248
+      }
+    ]
+  },
+  "demo_predictions": {
+    "safe_example": {
+      "transaction_id": "TXN-08133",
+      "amount": 5.36,
+      "hour": 13,
+      "merchant_category": "Grocery",
+      "distance_from_home": 2.89,
+      "actual_fraud_flag": 0,
+      "predicted_fraud_probability": 0.0
+    },
+    "risky_example": {
+      "transaction_id": "TXN-09656",
+      "amount": 509.53,
+      "hour": 0,
+      "merchant_category": "Entertainment",
+      "distance_from_home": 198.6,
+      "actual_fraud_flag": 1,
+      "predicted_fraud_probability": 1.0
+    }
+  }
+}

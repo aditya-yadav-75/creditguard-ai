@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets & Environment
+.env
+.env.*
+.streamlit/secrets.toml
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Logs & Temporary / Browser Artifacts
+*.log
+logs/
+tmp/
+*.tmp
+*.bak
+.cache/
+browser_evidence/
